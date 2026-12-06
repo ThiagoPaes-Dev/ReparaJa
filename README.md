@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ReparaJá
 
 O ReparaJá é um projeto desenvolvido com fins educacionais, com o objetivo de praticar e aprimorar conhecimentos em desenvolvimento web.
@@ -37,3 +38,7 @@ frontend/
 ## Status
 
 Em desenvolvimento.
+=======
+# ReparaJa
+Plataforma digital que conecta clientes a profissionais autônomos e pequenas empresas para facilitar a busca, comparação e contratação de serviços residenciais e pequenos reparos.
+>>>>>>> 3b1050770254bddcb9f95e1b4cb83243775254de
