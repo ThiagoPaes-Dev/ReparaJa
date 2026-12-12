@@ -1,7 +1,8 @@
+import { Home } from "./pages/public/Home";
 export function App() {
   return (
     <div>
-      <p>Olá meu amigo</p>
+      <Home/>
     </div>
   );
 }
